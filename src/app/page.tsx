@@ -1,102 +1,133 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <div style={{ fontFamily: "Segoe UI, Arial, sans-serif", backgroundColor: "#fdfdfd", color: "#222" }}>
+      {/* Navbar */}
+      <header
+        style={{
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center",
+          padding: "20px 60px",
+          backgroundColor: "#0d1b2a",
+          color: "white",
+          boxShadow: "0 2px 8px rgba(0,0,0,0.2)",
+        }}
+      >
+        <h1 style={{ fontSize: "26px", fontWeight: "bold", letterSpacing: "1px" }}>
+          Global Creative Studio
+        </h1>
+        <nav style={{ display: "flex", gap: "30px", fontSize: "16px" }}>
+          <a href="#" style={{ color: "white", textDecoration: "none" }}>Home</a>
+          <a href="#" style={{ color: "white", textDecoration: "none" }}>Services</a>
+          <a href="#" style={{ color: "white", textDecoration: "none" }}>Portfolio</a>
+          <a href="#" style={{ color: "white", textDecoration: "none" }}>Contact</a>
+        </nav>
+      </header>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+      {/* Hero Section */}
+      <section
+        style={{
+          display: "flex",
+          flexWrap: "wrap",
+          alignItems: "center",
+          justifyContent: "center",
+          padding: "100px 40px",
+          background: "linear-gradient(135deg, #ffffff, #e6faff)",
+        }}
+      >
+        <div style={{ maxWidth: "500px", marginRight: "40px" }}>
+          <h2 style={{ fontSize: "48px", color: "#0d1b2a", marginBottom: "20px", lineHeight: "1.2" }}>
+            Designing <span style={{ color: "#1e90ff" }}>World-Class</span> Experiences
+          </h2>
+          <p style={{ fontSize: "18px", marginBottom: "30px", color: "#333" }}>
+            We are a global creative agency delivering top-notch design, branding,
+            and marketing solutions that inspire businesses and engage customers.
+          </p>
+          <button
+            style={{
+              backgroundColor: "#1e90ff",
+              color: "white",
+              padding: "14px 28px",
+              border: "none",
+              borderRadius: "8px",
+              fontSize: "18px",
+              cursor: "pointer",
+              boxShadow: "0 4px 10px rgba(0,0,0,0.2)",
+            }}
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+            Get Started
+          </button>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
+        {/* Hero Image */}
+        <div style={{ maxWidth: "500px" }}>
+          <img
+            src="/agency.jpg"
+            alt="Creative Agency"
+            style={{
+              width: "100%",
+              borderRadius: "16px",
+              boxShadow: "0 8px 20px rgba(0,0,0,0.2)",
+            }}
           />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+        </div>
+      </section>
+
+      {/* Services Section */}
+      <section style={{ padding: "80px 40px", textAlign: "center", backgroundColor: "#f9f9f9" }}>
+        <h3 style={{ fontSize: "36px", marginBottom: "50px", color: "#0d1b2a" }}>Our Services</h3>
+        <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "30px" }}>
+          <div
+            style={{
+              backgroundColor: "white",
+              padding: "30px",
+              borderRadius: "12px",
+              width: "280px",
+              boxShadow: "0 6px 12px rgba(0,0,0,0.1)",
+            }}
+          >
+            <h4 style={{ fontSize: "22px", marginBottom: "15px", color: "#1e90ff" }}>Branding</h4>
+            <p>Crafting powerful brand identities that make businesses unforgettable.</p>
+          </div>
+          <div
+            style={{
+              backgroundColor: "white",
+              padding: "30px",
+              borderRadius: "12px",
+              width: "280px",
+              boxShadow: "0 6px 12px rgba(0,0,0,0.1)",
+            }}
+          >
+            <h4 style={{ fontSize: "22px", marginBottom: "15px", color: "#1e90ff" }}>Web Design</h4>
+            <p>Modern, responsive, and engaging websites for a global audience.</p>
+          </div>
+          <div
+            style={{
+              backgroundColor: "white",
+              padding: "30px",
+              borderRadius: "12px",
+              width: "280px",
+              boxShadow: "0 6px 12px rgba(0,0,0,0.1)",
+            }}
+          >
+            <h4 style={{ fontSize: "22px", marginBottom: "15px", color: "#1e90ff" }}>Marketing</h4>
+            <p>Global campaigns that connect with people everywhere.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer
+        style={{
+          backgroundColor: "#0d1b2a",
+          color: "white",
+          textAlign: "center",
+          padding: "30px",
+          marginTop: "60px",
+        }}
+      >
+        <p style={{ margin: 0, fontSize: "16px" }}>
+          © 2025 Global Creative Studio. All rights reserved.
+        </p>
       </footer>
     </div>
   );
